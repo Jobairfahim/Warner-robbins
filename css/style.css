@@ -289,7 +289,7 @@ p  { font-size: 1rem; color: var(--gray-700); }
   min-height: 88vh;
   display: flex; align-items: center;
   background-color: #07090f;
-  background-image: url('../assets/images/hero-warner.png');
+  background-image: url('../assets/images/hero-warner.webp');
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
